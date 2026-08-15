@@ -1,0 +1,6 @@
+{
+  "name": "Neon Cat Flappy Hyperdrive",
+  "description": "An aesthetic neon arcade flappy adventure featuring an animated Neon Cat, dynamic dopamine-infusing synthwave audio that evolves with score, and hyperdrive effects every 10 points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
